@@ -1,0 +1,15 @@
+POPD-TOPD
+Copyright 2026 the POPD-TOPD authors.
+
+This repository contains code adapted from the following open-source projects:
+
+- verl (https://github.com/volcengine/verl), Apache License 2.0.
+  The `verl/` directory is a modified copy of verl v0.7.0.
+- Rethinking-OPD (https://github.com/Thinking-Space/Rethinking-OPD).
+  Parts of the evaluation and distillation setup are based on this project.
+- SDPO (https://github.com/lasgroup/SDPO), Apache License 2.0.
+  `verl/verl/utils/reward_score/code_reward/code_sandbox.py` is adapted from
+  `verl/utils/reward_score/feedback/code.py`.
+- PRIME / EPFL math grading utilities (Apache License 2.0).
+  `verl/verl/utils/reward_score/ttrl_math/` is adapted from the verl / PRIME
+  reward scoring utilities.
